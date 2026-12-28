@@ -7,7 +7,9 @@
 <a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 </p>
 
-I'm a software engineer at Tata Consultancy Services in Bhubaneswar, India, working with Java, Spring Boot and microservices.
+I'm a software engineer at Tata Consultancy Services in Bhubaneswar, India. I work with Java, Spring Boot and microservices.
+
+In my own projects I look at what goes wrong in real systems: a customer who clicks Pay twice, a service that stops halfway, a webhook that never arrives. My main project is a payment gateway that handles all three.
 
 ## [Distributed payment gateway](https://github.com/KOUSTABHGOSWAMICR7/payment-gateway-distributed-microservices)
 
