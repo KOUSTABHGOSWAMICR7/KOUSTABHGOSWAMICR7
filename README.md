@@ -1,4 +1,4 @@
-<p><img src="assets/header.svg" width="100%" alt="Koustabh Goswami, full stack engineer"></p>
+<p><img src="assets/banner.svg" width="100%" alt="Koustabh Goswami, full stack engineer"></p>
 
 I build systems that stay correct when things fail, mostly with Java and Spring Boot. I work at Tata Consultancy Services in India, and you can find me on [LinkedIn](https://www.linkedin.com/in/koustabh-goswami-kg).
 
