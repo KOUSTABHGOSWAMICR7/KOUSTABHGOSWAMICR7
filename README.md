@@ -29,8 +29,24 @@ Merchants sign up, get API keys, and take card, UPI and net banking payments. It
 
 ## More projects
 
-<a href="https://github.com/KOUSTABHGOSWAMICR7/CodeMedia-Social-Media-Platform"><img src="assets/card-codemedia.svg" width="49%" alt="CodeMedia: a social network for developers with posts, comments, friends and a live chat, built with Node.js, Express, MongoDB and Socket.IO"></a>
-<a href="https://github.com/KOUSTABHGOSWAMICR7/Projects_2025_AI_Chat_Bot"><img src="assets/card-chatbot.svg" width="49%" alt="AI chatbot: a neural network trained in PyTorch, served with Flask"></a>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/KOUSTABHGOSWAMICR7/CodeMedia-Social-Media-Platform#readme"><img src="assets/demo-codemedia.gif" width="100%" alt="CodeMedia in use: posting a picture, liking it and talking in the live chat"></a>
+<h3>CodeMedia</h3>
+<p>A social network for developers, with picture posts, comments, likes, friends and a live chat.</p>
+<p><sub>Node.js, Express, MongoDB, Socket.IO</sub></p>
+<p><a href="https://github.com/KOUSTABHGOSWAMICR7/CodeMedia-Social-Media-Platform#readme"><b>See how it works</b></a> &nbsp;|&nbsp; <a href="https://github.com/KOUSTABHGOSWAMICR7/CodeMedia-Social-Media-Platform">Browse the code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/KOUSTABHGOSWAMICR7/Projects_2025_AI_Chat_Bot#readme"><img src="assets/demo-chatbot.gif" width="100%" alt="The chatbot explains Git, says it does not know the weather, and gives a coding problem"></a>
+<h3>AI chatbot</h3>
+<p>A neural network works out what you are asking about, and says so when it does not know.</p>
+<p><sub>Python, PyTorch, Flask</sub></p>
+<p><a href="https://github.com/KOUSTABHGOSWAMICR7/Projects_2025_AI_Chat_Bot#readme"><b>See how it works</b></a> &nbsp;|&nbsp; <a href="https://github.com/KOUSTABHGOSWAMICR7/Projects_2025_AI_Chat_Bot">Browse the code</a></p>
+</td>
+</tr>
+</table>
 
 I also kept the [first version of the payment gateway](https://github.com/KOUSTABHGOSWAMICR7/distributed-payment-gateway-like-razorpay), a single application, from before I split it into services.
 
