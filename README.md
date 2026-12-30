@@ -1,24 +1,25 @@
 <p>
 <picture>
-<source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
-<img src="assets/banner-wide.svg" width="100%" alt="Koustabh Goswami, full stack engineer. 20,000 payments load tested, 0 failed requests, 200 users at once.">
+<source media="(max-width: 600px)" srcset="assets/intro-phone.svg">
+<img src="assets/intro-wide.svg" width="100%" alt="Koustabh Goswami, full stack engineer. Java, Spring Boot, React, Kafka and Kubernetes.">
 </picture>
 </p>
 
-<p>
-<a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/demo/"><img src="assets/button-demo.svg" height="40" alt="Watch the 2-minute demo"></a>
-<a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/load-test/"><img src="assets/button-loadtest.svg" height="40" alt="See the load test"></a>
-<a href="https://github.com/KOUSTABHGOSWAMICR7/payment-gateway-distributed-microservices"><img src="assets/button-code.svg" height="40" alt="Read the code"></a>
-<a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a>
-</p>
-
 I build systems that stay correct when things fail: a customer who clicks Pay twice, a service that stops halfway, a webhook that never arrives. I work at Tata Consultancy Services in India, mostly with Java and Spring Boot.
+
+<p><a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a></p>
 
 ## Payment gateway
 
 A Razorpay-style gateway that takes card, UPI and net banking payments. It runs as separate Spring Boot services on Kubernetes, each with its own database.
 
 <a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/demo/"><img src="assets/demo-payment.gif" width="100%" alt="A card payment going through the gateway step by step. When the same payment is sent again, the customer is not charged twice."></a>
+
+<p>
+<a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/demo/"><img src="assets/button-demo.svg" height="40" alt="Watch the 2-minute demo"></a>
+<a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/load-test/"><img src="assets/button-loadtest.svg" height="40" alt="See the load test"></a>
+<a href="https://github.com/KOUSTABHGOSWAMICR7/payment-gateway-distributed-microservices"><img src="assets/button-code.svg" height="40" alt="Read the code"></a>
+</p>
 
 **What it handles**
 
@@ -29,12 +30,23 @@ A Razorpay-style gateway that takes card, UPI and net banking payments. It runs 
 
 **How a payment moves**
 
+<p>
 <picture>
 <source media="(max-width: 600px)" srcset="assets/flow-phone.svg">
 <img src="assets/flow-wide.svg" width="100%" alt="How a payment moves: merchant, API gateway, payment service, then the vault for the card and Kafka for events, which the operations service turns into webhooks and settlement">
 </picture>
+</p>
 
-<sub>The load test ran on one laptop with a simulated bank. <a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/load-test/">Full report</a></sub>
+**Load test results**
+
+<p>
+<picture>
+<source media="(max-width: 600px)" srcset="assets/results-phone.svg">
+<img src="assets/results-wide.svg" width="100%" alt="20,000 payments, 0 failed requests, 200 users at once">
+</picture>
+</p>
+
+<sub>Tested with JMeter on one laptop with a simulated bank. <a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/load-test/">Full report</a></sub>
 
 ## More projects
 
@@ -61,7 +73,9 @@ I also kept the [first version of the payment gateway](https://github.com/KOUSTA
 
 ## Skills
 
+<p>
 <picture>
 <source media="(max-width: 600px)" srcset="assets/skills-phone.svg">
 <img src="assets/skills-wide.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Cloud, Spring Security, REST APIs. Frontend: JavaScript, React, HTML, CSS. Data: PostgreSQL, MySQL, Redis, Apache Kafka. Reliability: SAGA, Outbox, Idempotency, Circuit breakers. Platform: Docker, Kubernetes, AWS, Prometheus, Grafana, Zipkin.">
 </picture>
+</p>
