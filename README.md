@@ -8,6 +8,7 @@
 </p>
 
 <p><a href="https://koustabhgoswamicr7.github.io/koustabh_goswami_portfolio/"><img src="assets/button-portfolio.svg" height="40" alt="See my portfolio"></a>
+<a href="https://koustabhgoswamicr7.github.io/koustabh_goswami_portfolio/resume/"><img src="assets/button-resume.svg" height="40" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a></p>
 
 ## Payzen
