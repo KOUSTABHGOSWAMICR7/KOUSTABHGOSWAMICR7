@@ -1,13 +1,13 @@
 <p>
 <picture>
-<source media="(max-width: 600px)" srcset="assets/top-phone.svg">
-<img src="assets/top-wide.svg" width="100%" alt="Koustabh Goswami, full stack engineer. Java, Spring Boot, React, Kafka and Kubernetes.">
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/top-phone-light.svg">
+<source media="(max-width: 600px)" srcset="assets/top-phone-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/top-wide-light.svg">
+<img src="assets/top-wide-dark.svg" width="100%" alt="Koustabh Goswami, full stack engineer. I build systems that stay correct when things fail.">
 </picture>
 </p>
 
-I build systems that stay correct when things fail. I work at Tata Consultancy Services, mostly with Java and Spring Boot.
-
-<p><a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/portfolio/"><img src="assets/go-portfolio.svg" height="40" alt="Portfolio"></a>
+<p><a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/portfolio/"><img src="assets/go-portfolio.svg" height="40" alt="See my portfolio"></a>
 <a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/go-linkedin.svg" height="40" alt="LinkedIn"></a></p>
 
 ## Payzen
@@ -61,7 +61,9 @@ A payment gateway for cards, UPI and net banking, modelled on Razorpay. Built wi
 
 <p>
 <picture>
-<source media="(max-width: 600px)" srcset="assets/stack-phone.svg">
-<img src="assets/stack-wide.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Cloud, Spring Security, REST APIs. Frontend: JavaScript, React, HTML, CSS. Data: PostgreSQL, MySQL, Redis, Apache Kafka. Reliability: SAGA, Outbox, Idempotency, Circuit breakers. Platform: Docker, Kubernetes, AWS, Prometheus, Grafana, Zipkin.">
+<source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/stack-phone-light.svg">
+<source media="(max-width: 600px)" srcset="assets/stack-phone-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="assets/stack-wide-light.svg">
+<img src="assets/stack-wide-dark.svg" width="100%" alt="Backend: Java, Spring Boot, Spring Cloud, Spring Security, REST APIs. Frontend: JavaScript, React, HTML, CSS. Data: PostgreSQL, MySQL, Redis, Apache Kafka. Reliability: SAGA, Outbox, Idempotency, Circuit breakers. Platform: Docker, Kubernetes, AWS, Prometheus, Grafana, Zipkin.">
 </picture>
 </p>
