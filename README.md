@@ -7,7 +7,7 @@
 </picture>
 </p>
 
-<p><a href="https://koustabhgoswamicr7.github.io/payment-gateway-loadtest/portfolio/"><img src="assets/button-portfolio.svg" height="40" alt="See my portfolio"></a>
+<p><a href="https://koustabhgoswamicr7.github.io/koustabh_goswami_portfolio/"><img src="assets/button-portfolio.svg" height="40" alt="See my portfolio"></a>
 <a href="https://www.linkedin.com/in/koustabh-goswami-kg"><img src="assets/button-linkedin.svg" height="40" alt="LinkedIn"></a></p>
 
 ## Payzen
